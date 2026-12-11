@@ -3,7 +3,7 @@
 
 package:
   name: r-yulab.utils
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: afb9d7e134bba9bebe5e359b2ed3474003f7dd9087c39e8d93031265b24d75f3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
